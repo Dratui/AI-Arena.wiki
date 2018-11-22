@@ -9,3 +9,4 @@ And three additional parts :
 - Tests
 - Graphical interface
 
+[How to create your own game](https://github.com/Dratui/2048_online/wiki/How-to-create-a-game)
