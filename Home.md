@@ -8,5 +8,4 @@ And three additional parts :
 - Genetics
 - Tests
 - Graphical interface
-<iframe style="width: 60%; height: 600px; overflow: hidden;" src="https://play2048.co/" width="60" height="60" scrolling="no">Iframes not supported</iframe>
 
