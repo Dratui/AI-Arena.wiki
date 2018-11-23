@@ -2,8 +2,8 @@
 We organized our project with different classes : 
 * Players
 * Games : 
-  *[games_2048](https://github.com/Dratui/2048_online/wiki/Games-:-2048) 
-  *other games
+  * [games_2048](https://github.com/Dratui/2048_online/wiki/Games-:-2048) 
+  * other games
 * Board
 
 And three additional parts : 
