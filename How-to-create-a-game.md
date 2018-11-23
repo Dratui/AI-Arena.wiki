@@ -83,17 +83,17 @@ In this file xxx is the name of your game
   Now that your game is fully functional, you should make it accessible from the tournament, to do so : <br/>
     * At the top of the code of the file /exe.py, add the name of your game to the list "listeGames" <br/>
     * In the file /src/tournament.py next to the functions import_2048 etc. add a function with the following syntax <br/>
-{
-`def import_[GAMENAME](self) : 
-        import src.games.game_[GAMENAME].player_interaction_[GAMENAME]
-        self.player_interaction = src.games.game_[GAMENAME].player_interaction_[GAMENAME]
-        import src.games.game_[GAMENAME].rules_[GAMENAME]
-        self.rules = src.games.game_[GAMENAME].rules_[GAMENAME]`
+{<br/>
+`def import_[GAMENAME](self) : <br/>
+        import src.games.game_[GAMENAME].player_interaction_[GAMENAME]<br/>
+        self.player_interaction = src.games.game_[GAMENAME].player_interaction_[GAMENAME]<br/>
+        import src.games.game_[GAMENAME].rules_[GAMENAME]<br/>
+        self.rules = src.games.game_[GAMENAME].rules_[GAMENAME]`<br/>
 }<br/>
     * Now in /src/tournament.py, in the function Gchoose_game add the following lines at the end <br/>
-{
-        `elif game == "[GAMENAME]":
-            self.game_name = "[GAMENAME]"
-            self.import_[GAMENAME]()`
+{<br/>
+        `elif game == "[GAMENAME]":<br/>
+            self.game_name = "[GAMENAME]"<br/>
+            self.import_[GAMENAME]()`<br/>
 }<br/>
     * There, now your game should be accessible from within the tournament.
