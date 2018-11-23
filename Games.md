@@ -45,13 +45,13 @@ Game already implemented :
           2 for down
           3 for left
 
-    * p4 :
+  * p4 :
 
-      * moves : number of the column (starting from 0)
+    * moves : number of the column (starting from 0)
 
-    * ttt :
+  * ttt :
 
-      * moves : number of the tile (0 to 8)
+    * moves : number of the tile (0 to 8)
           <br/>|0|1|2|
           <br/>|3|4|5|
           <br/>|6|7|8|
