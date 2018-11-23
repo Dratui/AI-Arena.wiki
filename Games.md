@@ -40,10 +40,10 @@ Game already implemented :
 
   * 2048 :
 
-    * moves : <br/>0 for up
-              <br/>1 for right
-              <br/>2 for down
-              <br/>3 for left
+    * moves : * 0 for up
+              * 1 for right
+              * 2 for down
+              * 3 for left
 
   * p4 :
 
