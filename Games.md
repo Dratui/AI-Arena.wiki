@@ -14,24 +14,26 @@ The main functions needed to initialize game objects are :
 
 Normalization:
 
-  * is_over : mandatory args : board, optional : player (if player given returns whether the player has win or not )
-        return : (is the game over (bool), which player has win (int)) (tuple)
+  * is_over : 
+    * mandatory args : board, optional : player (if player given returns whether the player has win or not )
+    * return : (is the game over (bool), which player has win (int)) (tuple)
 
 
-  * make_a_move : args : board, move, player
-          return : updated board (Board)
-
-          Also update the board attribute from the game object
-
-
-  * next_turn : args : None
-          return : None
-
-          Update the board at the end of each turn
+  * make_a_move : 
+    * args : board, move, player
+    * return : updated board (Board)
+    * Also update the board attribute from the game object
 
 
-  * move_effective : args : board
-             return : list of the move that would have an effect (list)
+  * next_turn : 
+      * args : None
+      * return : None
+      * Update the board at the end of each turn
+
+
+  * move_effective : 
+      * args : board
+      * return : list of the move that would have an effect (list)
 
   * An exemple of a game initialization can be found in the init_game_xxxx.py inside the folders of the three games that are already implemented
 
