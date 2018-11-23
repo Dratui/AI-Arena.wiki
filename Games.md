@@ -41,13 +41,12 @@ Game already implemented :
   * 2048 :
 
     * moves : 
-              * 0 for up
-              * 1 for right
-              * 2 for down
-              * 3 for left
+       * 0 for up
+       * 1 for right
+       * 2 for down
+       * 3 for left
 
   * p4 :
-
     * moves : number of the column (starting from 0)
 
   * ttt :
